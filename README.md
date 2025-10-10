@@ -1,4 +1,4 @@
-# Classification using PCA, t-SNE and Deep Learning
+# Classification using PCA, t-SNE, and Deep Learning
 
 A comprehensive machine learning project implementing dimensionality reduction techniques (PCA and t-SNE) combined with deep learning architectures for classification tasks.
 
@@ -47,4 +47,43 @@ The project implements deep neural networks for classification, potentially usin
 - Optimization algorithms (Adam, SGD)
 
 ## Installation
+**Clone the repository**
+git clone https://github.com/anoushka101/Classification-using-PCA-t-SNE-and-Deep-Learning.git
+cd Classification-using-PCA-t-SNE-and-Deep-Learning
+
+**Install required dependencies**
+pip install numpy pandas scikit-learn matplotlib seaborn tensorflow jupyter
+
+## Results
+
+The project provides insights into:
+- Optimal number of principal components for classification
+- Cluster separation quality using t-SNE
+- Classification accuracy with different preprocessing techniques
+- Visualization of decision boundaries and feature importance
+
+## Key Learnings
+
+- PCA is effective for linear dimensionality reduction and computational efficiency
+- t-SNE excels at revealing non-linear relationships and cluster structures
+- Dimensionality reduction can improve deep learning model performance and training speed
+- Proper preprocessing is crucial for achieving optimal classification results
+
+## Contributing
+
+Contributions are welcome! Feel free to:
+- Report bugs or issues
+- Suggest new features or improvements
+- Submit pull requests
+
+## License
+
+This project is open source and available for educational and research purposes.
+
+## Author
+
+**anoushka101**
+- GitHub: [@anoushka101](https://github.com/anoushka101)
+
+
 
