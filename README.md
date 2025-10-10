@@ -6,6 +6,11 @@ A comprehensive machine learning project implementing dimensionality reduction t
 
 This project explores the application of dimensionality reduction methods alongside deep neural networks to perform classification on high-dimensional datasets. The implementation demonstrates how PCA (Principal Component Analysis) and t-SNE (t-distributed Stochastic Neighbor Embedding) can be used for feature extraction, data visualization, and preprocessing before feeding data into deep learning models.
 
+## Dataset used
+
+https://github.com/zalandoresearch/fashion-mnist/blob/master/README.md
+
+
 ## Features
 
 - **Principal Component Analysis (PCA)**: Linear dimensionality reduction technique that transforms data while preserving maximum variance
